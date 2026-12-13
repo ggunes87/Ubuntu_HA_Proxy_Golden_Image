@@ -1,0 +1,1 @@
+# Ubuntu_HA_Proxy_Golden_Image
